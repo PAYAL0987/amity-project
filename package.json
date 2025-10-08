@@ -1,0 +1,100 @@
+{
+  "app_name": "Peaceful Mind - Yoga & Meditation",
+  "version": "1.0",
+  "developer": "Your Name",
+  "categories": {
+    "yoga_poses": [
+      {
+        "id": 1,
+        "name": "Mountain Pose",
+        "sanskrit_name": "Tadasana",
+        "level": "Beginner",
+        "duration_minutes": 2,
+        "benefits": [
+          "Improves posture",
+          "Strengthens thighs and knees",
+          "Increases awareness"
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Tree Pose",
+        "sanskrit_name": "Vrikshasana",
+        "level": "Intermediate",
+        "duration_minutes": 3,
+        "benefits": [
+          "Improves balance",
+          "Strengthens legs",
+          "Calms the mind"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Cobra Pose",
+        "sanskrit_name": "Bhujangasana",
+        "level": "Beginner",
+        "duration_minutes": 2,
+        "benefits": [
+          "Opens the chest",
+          "Strengthens the spine",
+          "Reduces stress"
+        ]
+      }
+    ],
+    "meditation_sessions": [
+      {
+        "id": 1,
+        "title": "Morning Mindfulness",
+        "duration_minutes": 10,
+        "focus": "Breathing",
+        "audio_file": "morning_mindfulness.mp3",
+        "instructions": [
+          "Find a quiet place.",
+          "Sit comfortably.",
+          "Close your eyes and breathe deeply.",
+          "Focus on your breath for 10 minutes."
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Evening Relaxation",
+        "duration_minutes": 15,
+        "focus": "Body Scan",
+        "audio_file": "evening_relax.mp3",
+        "instructions": [
+          "Lie down comfortably.",
+          "Close your eyes.",
+          "Notice each part of your body slowly.",
+          "Relax deeply and release all stress."
+        ]
+      }
+    ],
+    "breathing_exercises": [
+      {
+        "name": "Box Breathing",
+        "steps": [
+          "Inhale for 4 seconds",
+          "Hold for 4 seconds",
+          "Exhale for 4 seconds",
+          "Hold for 4 seconds"
+        ],
+        "benefits": "Reduces anxiety and increases focus"
+      },
+      {
+        "name": "Alternate Nostril Breathing",
+        "steps": [
+          "Close right nostril and inhale from left",
+          "Close left nostril and exhale from right",
+          "Repeat for 5 minutes"
+        ],
+        "benefits": "Balances energy and improves breathing"
+      }
+    ],
+    "motivational_quotes": [
+      "Breathe in peace, breathe out stress.",
+      "Yoga is the journey of the self, through the self, to the self.",
+      "Inhale the future, exhale the past.",
+      "Meditation is the key to unlock your inner peace."
+    ]
+  }
+}
